@@ -175,5 +175,3 @@ grid traces, uncertain forecasts, water use, and embodied emissions. The 32 °C
 threshold and policy weights are experimental choices. Future work should test
 different heat/carbon timing correlations, grid resolution, and better deadline
 admission policies before drawing operational conclusions.
-
-Presentation notes: [one-minute walkthrough](docs/PRESENTATION.md).
