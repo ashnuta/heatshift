@@ -1,0 +1,10 @@
+build/
+__pycache__/
+*.pyc
+.venv/
+slurm-*.out
+heatshift-*.out
+results/run/
+results/discovery*/
+results/bench*/
+results/validation*/

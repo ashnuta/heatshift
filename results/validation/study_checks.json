@@ -1,0 +1,12 @@
+{
+  "cases": 90,
+  "all_jobs_completed": true,
+  "identical_work_and_it_energy": true,
+  "total_missed_deadlines": 3,
+  "dt_halving_max_absolute_change": {
+    "carbon_kg": 0.11308433924000383,
+    "peak_c": 0.5202649295810033,
+    "hot_area_hours": 1.394270833334005,
+    "missed_deadlines": 0.0
+  }
+}

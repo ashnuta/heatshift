@@ -1,0 +1,23 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "processor": "",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "logical_cpus_visible": 9,
+  "affinity_cpus": 9,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "omp_grid": [
+    768,
+    512
+  ],
+  "omp_steps": 600,
+  "mpi_cases": 27,
+  "randomized_run_order_seed": 596,
+  "threads_per_mpi_rank": 1,
+  "slurm_job_id": null,
+  "slurm_cpus_per_task": null,
+  "environment": {
+    "UCX_VFS_ENABLE": "n",
+    "OMP_DYNAMIC": "FALSE",
+    "OMP_PROC_BIND": "FALSE"
+  }
+}

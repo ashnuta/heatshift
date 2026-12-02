@@ -1,0 +1,2 @@
+nx,ny,steps,threads,seconds,cell_updates_per_second,checksum
+768,512,600,4,0.249185547,946802905.868373,9444377.22627407

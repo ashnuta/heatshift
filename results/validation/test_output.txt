@@ -1,0 +1,22 @@
+./build/test_thermal
+PASS: uniform equilibrium
+PASS: analytic cooling solution and temporal convergence
+PASS: analytic diffusion mode and spatial convergence
+PASS: insulated heat conservation and maximum principle
+PASS: serial/OpenMP equality
+PASS: heat-source energy balance
+PASS: unstable timestep rejection
+python3 tests/test_integration.py
+test_compiled_serial_baseline_equal (__main__.Integration.test_compiled_serial_baseline_equal) ... ok
+test_full_openmp_results_equal (__main__.Integration.test_full_openmp_results_equal) ... ok
+test_invalid_inputs_fail (__main__.Integration.test_invalid_inputs_fail) ... ok
+test_job_conservation_capacity_and_deadlines (__main__.Integration.test_job_conservation_capacity_and_deadlines) ... ok
+test_mpi_task_coverage_and_equality (__main__.Integration.test_mpi_task_coverage_and_equality) ... hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+ok
+test_trace_emissions_accounting (__main__.Integration.test_trace_emissions_accounting) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.657s
+
+OK

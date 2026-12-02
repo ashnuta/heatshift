@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "nx": 48, "ny": 32, "dt_s": 1,
+  "seed": 7, "seed_count": 3, "threads_per_rank": 1, "mpi_ranks": 1,
+  "wall_seconds": 6.120110491,
+  "compiler": "14.2.0",
+  "synthetic_data": true, "trace_files": false
+}
