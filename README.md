@@ -117,7 +117,7 @@ threads per rank. See [validation evidence](docs/VALIDATION.md).
 
 ### USC Discovery run
 
-The hybrid program completed on USC Discovery on December 2, 2026:
+The hybrid program completed on USC Discovery:
 
 | Item | Verified result |
 |---|---|
